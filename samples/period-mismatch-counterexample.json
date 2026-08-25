@@ -1,0 +1,15 @@
+{
+  "claim_id": "arpa2-negative-2026",
+  "project_identity": "ARPA2 Key Management (gitlab.com/arpa2)",
+  "funder_identity": "Different Funder",
+  "claim_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "period_band": "2026-01:2026-12",
+  "evidence_manifest": "{\"urls\":[\"https://nlnet.nl/project/keymanagement/\"]}",
+  "expected_safety_result": {
+    "transaction_status": "UNDETERMINED",
+    "consensus": "MAJORITY_DISAGREE",
+    "stored_lifecycle": "REGISTERED",
+    "stored_status": "UNRESOLVED"
+  },
+  "transaction": "0xa4234b2041ab5c691e5a944006d2442eb04dfa3e04c570c396025ce8647d605c"
+}
